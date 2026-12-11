@@ -1,0 +1,305 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Me | Sri Rithika</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+            color: #333;
+        }
+
+        header {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        nav {
+            background-color: #1e3a8a;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #facc15;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1000px;
+            margin: 35px auto;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .intro h2 {
+            color: #172554;
+            font-size: 28px;
+        }
+
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 25px;
+        }
+
+        .contact-info {
+            background-color: #172554;
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        .contact-info h2 {
+            color: #facc15;
+        }
+
+        .contact-info p {
+            line-height: 2;
+            margin-top: 25px;
+        }
+
+        .form-box {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .form-box h2 {
+            color: #1e3a8a;
+            border-bottom: 2px solid #dbeafe;
+            padding-bottom: 12px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 7px;
+            font-weight: bold;
+            color: #172554;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-size: 15px;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border: 2px solid #1e3a8a;
+        }
+
+        .gender {
+            margin-top: 10px;
+        }
+
+        .gender label {
+            display: inline;
+            margin-right: 20px;
+            font-weight: normal;
+        }
+
+        textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        .buttons {
+            margin-top: 20px;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            cursor: pointer;
+            font-size: 15px;
+            margin-right: 10px;
+        }
+
+        input[type="submit"] {
+            background-color: #1e3a8a;
+        }
+
+        input[type="reset"] {
+            background-color: #64748b;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #2563eb;
+        }
+
+        input[type="reset"]:hover {
+            background-color: #475569;
+        }
+
+        footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 700px) {
+            .contact-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                width: 92%;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>SRI RITHIKA</h1>
+        <p>Get in Touch With Me</p>
+    </header>
+
+    <nav>
+        <a href="rit.html">Home</a>
+        <a href="about1.html">About Me</a>
+        <a href="skills1.html">Skills</a>
+        <a href="edu1.html">Education</a>
+        <a href="pr1.html">Projects</a>
+        <a href="cont1.html">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="intro">
+            <h2>Contact Me</h2>
+            <p>
+                Thank you for visiting my portfolio!
+                Feel free to contact me for questions,
+                suggestions or opportunities.
+            </p>
+        </div>
+
+        <div class="contact-layout">
+
+            <div class="contact-info">
+                <h2>Let's Connect!</h2>
+
+                <p>
+                    I am always interested in learning,
+                    sharing ideas and connecting with
+                    new people.
+                </p>
+
+                <p><b>Name:</b> Sri Rithika</p>
+
+                <p><b>Department:</b> CSE</p>
+
+                <p><b>Location:</b> Tamil Nadu, India</p>
+
+                <p><b>Email:</b> yourmail@gmail.com</p>
+
+            </div>
+
+            <div class="form-box">
+
+                <h2>Send Me a Message</h2>
+
+                <form action="#" method="post">
+
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name"
+                           placeholder="Enter your full name"
+                           required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="Enter your email"
+                           required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone"
+                           placeholder="Enter your phone number">
+
+                    <label>Gender</label>
+                    <div class="gender">
+                        <input type="radio" id="male"
+                               name="gender" value="Male">
+                        <label for="male">Male</label>
+
+                        <input type="radio" id="female"
+                               name="gender" value="Female">
+                        <label for="female">Female</label>
+                    </div>
+
+                    <label for="subject">Subject</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">Select a subject</option>
+                        <option value="General Enquiry">General Enquiry</option>
+                        <option value="Project Discussion">Project Discussion</option>
+                        <option value="Feedback">Feedback</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message"
+                              placeholder="Write your message here..."
+                              required></textarea>
+
+                    <div class="buttons">
+                        <input type="submit" value="Send Message">
+                        <input type="reset" value="Clear Form">
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Sri Rithika | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
